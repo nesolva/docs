@@ -18,6 +18,7 @@ Buscá por email completo. La lista muestra la persona, su estado, sus roles, si
 | **Sin verificar** | La persona todavía no confirmó su email. |
 | **Desactivado** | Alguien de tu organización desactivó la cuenta. |
 | **Bloqueado** | El ingreso de la persona está bloqueado. Si necesitás ayuda con una cuenta bloqueada, escribinos. |
+| **Eliminación programada** | La cuenta está cerrada y se va a eliminar en la fecha que ves al lado. |
 
 ## Invitar a una persona
 
@@ -52,7 +53,7 @@ Desde esa pantalla podés:
 - Cambiar sus roles.
 
 <Warning>
-  No podés desactivar ni eliminar tu propia cuenta. El Backoffice responde "No podés hacer eso sobre tu propia cuenta." Pedile a otra persona administradora que lo haga.
+  En el Backoffice no podés desactivar ni eliminar tu propia cuenta. Responde "No podés hacer eso sobre tu propia cuenta." Pedile a otra persona administradora que lo haga. Para eliminar la tuya, también podés usar [Mi cuenta](/es/ailita/cuenta/datos-personales#eliminar-tu-cuenta).
 </Warning>
 
 ### Seguridad de la cuenta
@@ -61,9 +62,32 @@ La tarjeta **Seguridad** sirve para cuando alguien pierde su teléfono o sospech
 
 - **Cerrar todas las sesiones**: la persona tiene que volver a ingresar en todos sus dispositivos.
 - **Reiniciar segundo factor**: se quitan su app de autenticación y sus passkeys, y la persona las configura de nuevo en su próximo ingreso. Antes de hacerlo, confirmá su identidad por otro canal, como en [Recuperación de acceso](/es/ailita/admin/recuperacion-de-acceso).
-- **Eliminar usuario**: borra la cuenta y no se puede deshacer. Solo una persona administradora de la organización puede eliminar un usuario: las personas no pueden eliminar su propia cuenta.
+- **Eliminar usuario**: cierra la cuenta y programa su eliminación. Mirá [Eliminar un usuario](#eliminar-un-usuario).
 
 Si el Backoffice te pide confirmar tu identidad antes de alguna de estas acciones, seguí los pasos que se explican en [El Backoffice](/es/ailita/admin/introduccion) y repetí la acción.
+
+## Eliminar un usuario
+
+<Steps>
+  <Step title="Abrí a la persona">
+    En **Usuarios**, entrá a su cuenta. En la tarjeta **Seguridad**, tocá **Eliminar usuario**.
+  </Step>
+  <Step title="Confirmá">
+    Tocá **Deslizá para eliminar**.
+  </Step>
+</Steps>
+
+La cuenta se cierra en el momento, con todas sus sesiones. Se quitan sus permisos sobre las aplicaciones. También se cancelan las invitaciones con rol que esa persona había enviado. La persona pasa a **Eliminación programada**.
+
+Mientras la cuenta está en ese estado, la pantalla de la persona muestra la fecha y el botón **Restaurar**. No muestra otras acciones.
+
+Las personas también pueden eliminar su propia cuenta desde **Mi cuenta**. Aparecen igual en la lista y podés restaurarlas.
+
+### Restaurar una cuenta
+
+Tocá **Restaurar** antes de la fecha. Ves **Cuenta restaurada.** La cuenta vuelve al estado que tenía antes. Las sesiones que se cerraron y los permisos sobre las aplicaciones no vuelven. Puede que la persona tenga que autorizarlas de nuevo.
+
+Después de la fecha la cuenta se elimina y no se puede recuperar.
 
 ## Si algo falla
 

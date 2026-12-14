@@ -1,0 +1,115 @@
+---
+title: "Integraciones"
+description: "Credenciales para que sistemas externos se conecten con los productos de tu organización."
+icon: "plug"
+---
+
+import { NecesitasAyuda } from "/snippets/necesitas-ayuda.mdx";
+
+En **Mi organización**, la sección **Integraciones** te deja administrar las credenciales de los sistemas externos que se conectan con los productos de tu organización, como Power BI o SAP. Nesolva crea cada integración y define sus permisos y las direcciones IP permitidas. Vos generás las credenciales. Para crear una integración, [escribinos](/es/ayuda/soporte).
+
+Para ver esta sección necesitás el permiso para ver las integraciones y generar sus credenciales.
+
+## Qué ves de cada integración
+
+- Su estado: **Activa** o **Deshabilitada**. Una integración deshabilitada no puede usar sus credenciales ni generar nuevas.
+- **Permisos**: lo que puede hacer.
+- **IP permitidas**: desde dónde puede conectarse. Las carga el equipo de Nesolva. Sin ninguna, la integración no puede conectarse.
+- **Credenciales**: cada una con su identificador, sus fechas, su último uso y su estado.
+
+## Tipos de credencial
+
+Ves los botones de los tipos que Nesolva habilitó para la integración.
+
+| Tipo | Qué es |
+|---|---|
+| **OAuth (client credentials)** | Un identificador y un secreto. |
+| **Clave estática** | Una sola clave que vence. La fecha aparece en la columna **Vence**. |
+| **OAuth (clave pública)** | Tu sistema usa su clave privada. No hay secreto para guardar. |
+
+## Generar una credencial
+
+<Steps>
+  <Step title="Generala">
+    Tocá **Generar** seguido del tipo de credencial.
+  </Step>
+  <Step title="Guardá el secreto">
+    El secreto se muestra una sola vez. Guardalo en un gestor de secretos y tocá **Ya lo guardé**. Si lo perdés, tenés que regenerarlo.
+  </Step>
+</Steps>
+
+## Usar una clave pública
+
+El equipo del sistema que se va a conectar genera un par de claves y te pasa la **clave pública**. La clave privada se queda en ese sistema.
+
+<Warning>
+  Nunca pidas, copies ni compartas la clave privada. Si la pegás en el Backoffice, la rechaza y no envía nada.
+</Warning>
+
+<Steps>
+  <Step title="Abrí el asistente">
+    En la integración, tocá **Usar una clave pública**.
+  </Step>
+  <Step title="Pegá la clave pública">
+    Pegá la clave que te pasaron y tocá **Continuar**.
+  </Step>
+  <Step title="Completá el identificador de la clave">
+    Escribí el identificador que usa el sistema para su clave. Si viene completado, dejalo como está. Si te deja elegir un algoritmo, preguntale al equipo del sistema. Tocá **Continuar**.
+  </Step>
+  <Step title="Registrá la clave">
+    Revisá los datos y tocá **Registrar clave**. Si la integración ya tenía una credencial de este tipo, el Backoffice te pide confirmar con **Deslizá para regenerar**.
+  </Step>
+  <Step title="Pasá el identificador de cliente">
+    Pasale al equipo del sistema el **client_id** que aparece en pantalla y tocá **Listo**.
+  </Step>
+</Steps>
+
+## Cambiar una credencial sin cortar el servicio
+
+### OAuth con secreto o clave estática
+
+<Steps>
+  <Step title="Regenerá">
+    Tocá **Regenerar** seguido del tipo y **Deslizá para regenerar**. Guardá el secreto nuevo.
+  </Step>
+  <Step title="Cambiá el sistema">
+    Configurá el sistema externo con la credencial nueva. La anterior sigue funcionando hasta la fecha que muestra la columna **Estado**, en **Vigente hasta**.
+  </Step>
+  <Step title="Cortá la anterior">
+    Cuando el sistema ya use la nueva, tocá **Revocar ahora** y **Deslizá para revocar**.
+  </Step>
+</Steps>
+
+Si regenerás de nuevo mientras la anterior sigue vigente, esa deja de funcionar en el momento. Una clave estática nunca funciona más allá de su propio vencimiento.
+
+### Clave pública
+
+<Steps>
+  <Step title="Agregá la clave nueva">
+    En la lista de claves, tocá **Agregar clave** y seguí los mismos pasos.
+  </Step>
+  <Step title="Cambiá el sistema">
+    Configurá el sistema para que use la clave nueva. La anterior sigue funcionando.
+  </Step>
+  <Step title="Quitá la anterior">
+    Tocá **Quitar** en la clave vieja y **Deslizá para quitar**.
+  </Step>
+</Steps>
+
+## Conectar una herramienta de seguridad
+
+Podés conectar un sistema que reúna registros de seguridad (SIEM) para que lea la actividad de tu organización.
+
+<Steps>
+  <Step title="Pedí el permiso">
+    La integración necesita el permiso **Leer el registro de auditoría de la organización**. Pedíselo a Nesolva.
+  </Step>
+  <Step title="Generá la credencial">
+    Usá una credencial **OAuth (client credentials)** o **OAuth (clave pública)**. La clave estática no sirve para leer la actividad.
+  </Step>
+  <Step title="Pedí los datos de conexión">
+    [Escribinos](/es/ayuda/soporte) y te pasamos los datos técnicos para configurar tu herramienta. Contanos desde qué direcciones IP se va a conectar.
+  </Step>
+</Steps>
+
+<NecesitasAyuda />

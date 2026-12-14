@@ -76,6 +76,9 @@
                   "es/ailita/admin/dominios-y-sso",
                   "es/ailita/admin/casilla-de-facturacion",
                   "es/ailita/admin/recuperacion-de-acceso",
+                  "es/ailita/admin/aplicaciones",
+                  "es/ailita/admin/actividad",
+                  "es/ailita/admin/integraciones",
                   "es/ailita/admin/problemas"
                 ]
               }
