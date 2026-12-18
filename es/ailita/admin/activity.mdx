@@ -1,0 +1,50 @@
+---
+title: "Actividad de la organización"
+description: "Filtrá los eventos de seguridad y exportalos a un archivo CSV."
+icon: "clock-rotate-left"
+---
+
+import { NecesitasAyuda } from "/snippets/necesitas-ayuda.mdx";
+
+En **Mi organización**, la sección **Actividad** muestra los eventos de seguridad de tu organización, del más nuevo al más viejo. Tocá **Ver anteriores** para ver más. Necesitás el permiso para gestionar usuarios y actividad.
+
+## Filtrar la actividad
+
+Podés combinar varios filtros.
+
+| Filtro | Cómo usarlo |
+|---|---|
+| **Persona (email exacto)** | Escribí el email completo y tocá **Buscar**. También podés tocar el nombre de una persona en la lista. |
+| **Tipo de evento** | Marcá uno o varios tipos. |
+| **App** | Elegí una aplicación. |
+| **Desde el día** y **Hasta el día** | Elegí las fechas. El primer y el último día quedan incluidos. |
+
+Para sacar el filtro de una persona, tocá la cruz al lado de su nombre. Para sacar todos, tocá **Limpiar filtros**.
+
+Si te pide que confirmes que sos vos al buscar una persona, confirmá y buscá de nuevo.
+
+## Exportar la actividad
+
+<Steps>
+  <Step title="Elegí las fechas">
+    Completá **Desde el día** y **Hasta el día**. Sin las dos fechas no podés exportar.
+  </Step>
+  <Step title="Ajustá los filtros">
+    El archivo respeta los filtros que tengas puestos.
+  </Step>
+  <Step title="Exportá">
+    Tocá **Exportar CSV**. Se descarga un archivo.
+  </Step>
+</Steps>
+
+El archivo tiene una fila por evento, con la fecha, el tipo de evento, la persona, quién hizo la acción, la aplicación, la dirección IP y el detalle. El tipo de evento aparece como un código en inglés.
+
+Cada exportación queda registrada en la actividad como **Actividad exportada**, con quién la hizo.
+
+<Warning>
+  El archivo tiene datos personales de tu equipo. Guardalo en un lugar seguro y borralo cuando ya no lo necesites.
+</Warning>
+
+Si la exportación falla, mirá [Solución de problemas](/es/ailita/admin/troubleshooting).
+
+<NecesitasAyuda />

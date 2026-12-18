@@ -13,7 +13,7 @@ Alfred, and for the administrators of their organizations. Built with [Mintlify]
 
 ## Preview locally
 
-Mintlify needs Node 20 or 22.
+Mintlify needs Node 22.20 or later.
 
 ```bash
 npx mint@latest dev

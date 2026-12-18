@@ -36,47 +36,50 @@
               {
                 "group": "Primeros pasos",
                 "pages": [
-                  "es/ailita/introduccion",
-                  "es/ailita/crear-cuenta",
-                  "es/ailita/iniciar-sesion"
+                  "es/ailita/introduction",
+                  "es/ailita/create-account",
+                  "es/ailita/sign-in"
                 ]
               },
               {
                 "group": "Tu cuenta",
                 "pages": [
-                  "es/ailita/cuenta/datos-personales",
-                  "es/ailita/cuenta/seguridad",
-                  "es/ailita/cuenta/aplicaciones",
-                  "es/ailita/cuenta/dispositivos-y-sesiones",
-                  "es/ailita/cuenta/actividad"
+                  "es/ailita/account/personal-data",
+                  "es/ailita/account/security",
+                  "es/ailita/account/applications",
+                  "es/ailita/account/devices-and-sessions",
+                  "es/ailita/account/activity"
                 ]
               },
               {
                 "group": "Recuperar el acceso",
                 "pages": [
-                  "es/ailita/recuperar/contrasena",
-                  "es/ailita/recuperar/segundo-factor"
+                  "es/ailita/recover/password",
+                  "es/ailita/recover/second-factor"
                 ]
               },
               {
                 "group": "Solución de problemas",
                 "pages": [
-                  "es/ailita/problemas/iniciar-sesion",
-                  "es/ailita/problemas/codigos-y-segundo-factor",
-                  "es/ailita/problemas/cuenta-e-invitaciones"
+                  "es/ailita/troubleshooting/sign-in",
+                  "es/ailita/troubleshooting/codes-and-second-factor",
+                  "es/ailita/troubleshooting/account-and-invitations"
                 ]
               },
               {
                 "group": "Para administradores",
                 "pages": [
-                  "es/ailita/admin/introduccion",
-                  "es/ailita/admin/usuarios-e-invitaciones",
+                  "es/ailita/admin/introduction",
+                  "es/ailita/admin/users-and-invitations",
                   "es/ailita/admin/roles",
-                  "es/ailita/admin/acceso-y-seguridad",
-                  "es/ailita/admin/dominios-y-sso",
-                  "es/ailita/admin/casilla-de-facturacion",
-                  "es/ailita/admin/recuperacion-de-acceso",
-                  "es/ailita/admin/problemas"
+                  "es/ailita/admin/access-and-security",
+                  "es/ailita/admin/domains-and-sso",
+                  "es/ailita/admin/billing-mailbox",
+                  "es/ailita/admin/access-recovery",
+                  "es/ailita/admin/applications",
+                  "es/ailita/admin/activity",
+                  "es/ailita/admin/integrations",
+                  "es/ailita/admin/troubleshooting"
                 ]
               }
             ]
@@ -88,24 +91,24 @@
               {
                 "group": "Primeros pasos",
                 "pages": [
-                  "es/alfred/introduccion",
-                  "es/alfred/ingresar"
+                  "es/alfred/introduction",
+                  "es/alfred/sign-in"
                 ]
               },
               {
                 "group": "Trabajo diario",
                 "pages": [
-                  "es/alfred/panel-y-tareas",
-                  "es/alfred/subir-factura",
-                  "es/alfred/revisar-tarea",
-                  "es/alfred/facturas",
-                  "es/alfred/ordenes-de-compra"
+                  "es/alfred/dashboard-and-tasks",
+                  "es/alfred/upload-invoice",
+                  "es/alfred/review-task",
+                  "es/alfred/invoices",
+                  "es/alfred/purchase-orders"
                 ]
               },
               {
                 "group": "Solución de problemas",
                 "pages": [
-                  "es/alfred/problemas"
+                  "es/alfred/troubleshooting"
                 ]
               }
             ]
@@ -117,10 +120,10 @@
               {
                 "group": "Ayuda",
                 "pages": [
-                  "es/ayuda/soporte",
-                  "es/ayuda/preguntas-frecuentes",
-                  "es/ayuda/novedades",
-                  "es/ayuda/datos-y-privacidad"
+                  "es/help/support",
+                  "es/help/faq",
+                  "es/help/whats-new",
+                  "es/help/data-and-privacy"
                 ]
               }
             ]
@@ -162,8 +165,168 @@
   },
   "redirects": [
     {
+      "source": "/es/ailita/introduccion",
+      "destination": "/es/ailita/introduction",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/crear-cuenta",
+      "destination": "/es/ailita/create-account",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/iniciar-sesion",
+      "destination": "/es/ailita/sign-in",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/cuenta/actividad",
+      "destination": "/es/ailita/account/activity",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/cuenta/aplicaciones",
+      "destination": "/es/ailita/account/applications",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/cuenta/datos-personales",
+      "destination": "/es/ailita/account/personal-data",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/cuenta/dispositivos-y-sesiones",
+      "destination": "/es/ailita/account/devices-and-sessions",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/cuenta/seguridad",
+      "destination": "/es/ailita/account/security",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/recuperar/contrasena",
+      "destination": "/es/ailita/recover/password",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/recuperar/segundo-factor",
+      "destination": "/es/ailita/recover/second-factor",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/problemas/codigos-y-segundo-factor",
+      "destination": "/es/ailita/troubleshooting/codes-and-second-factor",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/problemas/cuenta-e-invitaciones",
+      "destination": "/es/ailita/troubleshooting/account-and-invitations",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/problemas/iniciar-sesion",
+      "destination": "/es/ailita/troubleshooting/sign-in",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/introduccion",
+      "destination": "/es/ailita/admin/introduction",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/acceso-y-seguridad",
+      "destination": "/es/ailita/admin/access-and-security",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/casilla-de-facturacion",
+      "destination": "/es/ailita/admin/billing-mailbox",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/dominios-y-sso",
+      "destination": "/es/ailita/admin/domains-and-sso",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/recuperacion-de-acceso",
+      "destination": "/es/ailita/admin/access-recovery",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/usuarios-e-invitaciones",
+      "destination": "/es/ailita/admin/users-and-invitations",
+      "permanent": true
+    },
+    {
+      "source": "/es/ailita/admin/problemas",
+      "destination": "/es/ailita/admin/troubleshooting",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/introduccion",
+      "destination": "/es/alfred/introduction",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/ingresar",
+      "destination": "/es/alfred/sign-in",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/facturas",
+      "destination": "/es/alfred/invoices",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/subir-factura",
+      "destination": "/es/alfred/upload-invoice",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/ordenes-de-compra",
+      "destination": "/es/alfred/purchase-orders",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/panel-y-tareas",
+      "destination": "/es/alfred/dashboard-and-tasks",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/revisar-tarea",
+      "destination": "/es/alfred/review-task",
+      "permanent": true
+    },
+    {
+      "source": "/es/alfred/problemas",
+      "destination": "/es/alfred/troubleshooting",
+      "permanent": true
+    },
+    {
+      "source": "/es/ayuda/datos-y-privacidad",
+      "destination": "/es/help/data-and-privacy",
+      "permanent": true
+    },
+    {
+      "source": "/es/ayuda/novedades",
+      "destination": "/es/help/whats-new",
+      "permanent": true
+    },
+    {
+      "source": "/es/ayuda/preguntas-frecuentes",
+      "destination": "/es/help/faq",
+      "permanent": true
+    },
+    {
+      "source": "/es/ayuda/soporte",
+      "destination": "/es/help/support",
+      "permanent": true
+    },
+    {
       "source": "/ailita/:slug*",
-      "destination": "/es/ailita/introduccion"
+      "destination": "/es/ailita/introduction"
     },
     {
       "source": "/essentials/:slug*",
