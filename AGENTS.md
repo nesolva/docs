@@ -5,7 +5,7 @@
 - Public help site for Nesolva products, built on [Mintlify](https://mintlify.com)
 - Pages are MDX files with YAML frontmatter under `es/` (Spanish, default) and later `en/`
 - Configuration lives in `docs.json`
-- Preview with `npx mint@latest dev` (Node 20 or 22)
+- Preview with `npx mint@latest dev` (Node 22.20 or later)
 - Checks: `bash scripts/check-public-content.sh`, `node scripts/check-nav.mjs`, `npx mint@latest broken-links`
 
 ## Terminology
